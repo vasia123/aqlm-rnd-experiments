@@ -1,0 +1,6 @@
+{
+  "base_model": "ISTA-DASLab/Phi-3-mini-4k-instruct-AQLM-1x16",
+  "rank": 4,
+  "tuned": "results/phase_feature_kd/r4_beta20.pt",
+  "ppl_wikitext2": 7.813276262336619
+}

@@ -1,0 +1,377 @@
+{
+  "config": {
+    "student": "ISTA-DASLab/Phi-3-mini-4k-instruct-AQLM-1x16",
+    "teacher_cache": "cache/teacher/phi3_mini_fp_full",
+    "out": "results/sweep_kd_v_phi3_v5/rev_T2_lr5e6_seed7.json",
+    "kd_forward_weight": 0.0,
+    "kd_reverse_weight": 1.0,
+    "temperature": 2.0,
+    "use_topk_kl": false,
+    "steps": 50,
+    "batch_size": 1,
+    "lr": 5e-06,
+    "weight_decay": 0.0,
+    "grad_clip": 1.0,
+    "log_every": 10,
+    "seed": 7,
+    "device": "cuda"
+  },
+  "kd_config": {
+    "alpha": 0.0,
+    "gamma": 1.0,
+    "T": 2.0
+  },
+  "metrics": [
+    {
+      "loss/reverse_kl": 0.6217750906944275,
+      "loss/total": 0.6217750906944275,
+      "step": 0,
+      "step_time_s": 2.678490161895752,
+      "peak_vram_gb": 4.3789824
+    },
+    {
+      "loss/reverse_kl": 0.4314107298851013,
+      "loss/total": 0.4314107298851013,
+      "step": 1,
+      "step_time_s": 1.1635410785675049,
+      "peak_vram_gb": 4.647712768
+    },
+    {
+      "loss/reverse_kl": 0.8483554124832153,
+      "loss/total": 0.8483554124832153,
+      "step": 2,
+      "step_time_s": 1.1643435955047607,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 0.7453798055648804,
+      "loss/total": 0.7453798055648804,
+      "step": 3,
+      "step_time_s": 1.1666369438171387,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 0.9507762789726257,
+      "loss/total": 0.9507762789726257,
+      "step": 4,
+      "step_time_s": 1.1676652431488037,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 0.5501904487609863,
+      "loss/total": 0.5501904487609863,
+      "step": 5,
+      "step_time_s": 1.1678802967071533,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 0.5558037757873535,
+      "loss/total": 0.5558037757873535,
+      "step": 6,
+      "step_time_s": 1.1661229133605957,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 1.199642539024353,
+      "loss/total": 1.199642539024353,
+      "step": 7,
+      "step_time_s": 1.1664423942565918,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 0.583728551864624,
+      "loss/total": 0.583728551864624,
+      "step": 8,
+      "step_time_s": 1.165090799331665,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 0.5383130311965942,
+      "loss/total": 0.5383130311965942,
+      "step": 9,
+      "step_time_s": 1.1657514572143555,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 0.6382408142089844,
+      "loss/total": 0.6382408142089844,
+      "step": 10,
+      "step_time_s": 1.16438627243042,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 0.6121457815170288,
+      "loss/total": 0.6121457815170288,
+      "step": 11,
+      "step_time_s": 1.1660068035125732,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 0.6991414427757263,
+      "loss/total": 0.6991414427757263,
+      "step": 12,
+      "step_time_s": 1.169585943222046,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 0.74693763256073,
+      "loss/total": 0.74693763256073,
+      "step": 13,
+      "step_time_s": 1.1606996059417725,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 0.5688413381576538,
+      "loss/total": 0.5688413381576538,
+      "step": 14,
+      "step_time_s": 1.1610913276672363,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 0.7091951370239258,
+      "loss/total": 0.7091951370239258,
+      "step": 15,
+      "step_time_s": 1.1656994819641113,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 0.6588975787162781,
+      "loss/total": 0.6588975787162781,
+      "step": 16,
+      "step_time_s": 1.1671061515808105,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 0.5105020403862,
+      "loss/total": 0.5105020403862,
+      "step": 17,
+      "step_time_s": 1.1667392253875732,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 0.7239564657211304,
+      "loss/total": 0.7239564657211304,
+      "step": 18,
+      "step_time_s": 1.1662094593048096,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 1.4209789037704468,
+      "loss/total": 1.4209789037704468,
+      "step": 19,
+      "step_time_s": 1.1648695468902588,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 0.4990187883377075,
+      "loss/total": 0.4990187883377075,
+      "step": 20,
+      "step_time_s": 1.163593053817749,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 0.4435245990753174,
+      "loss/total": 0.4435245990753174,
+      "step": 21,
+      "step_time_s": 1.164900541305542,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 0.5102515816688538,
+      "loss/total": 0.5102515816688538,
+      "step": 22,
+      "step_time_s": 1.350891351699829,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 0.7407216429710388,
+      "loss/total": 0.7407216429710388,
+      "step": 23,
+      "step_time_s": 1.1639037132263184,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 0.9872069954872131,
+      "loss/total": 0.9872069954872131,
+      "step": 24,
+      "step_time_s": 1.1634843349456787,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 0.5085368156433105,
+      "loss/total": 0.5085368156433105,
+      "step": 25,
+      "step_time_s": 1.1648423671722412,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 0.8185336589813232,
+      "loss/total": 0.8185336589813232,
+      "step": 26,
+      "step_time_s": 1.1665916442871094,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 0.6786181330680847,
+      "loss/total": 0.6786181330680847,
+      "step": 27,
+      "step_time_s": 1.166146993637085,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 0.6846256256103516,
+      "loss/total": 0.6846256256103516,
+      "step": 28,
+      "step_time_s": 1.1670470237731934,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 1.038559913635254,
+      "loss/total": 1.038559913635254,
+      "step": 29,
+      "step_time_s": 1.16609787940979,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 0.56607985496521,
+      "loss/total": 0.56607985496521,
+      "step": 30,
+      "step_time_s": 1.1661720275878906,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 0.41957324743270874,
+      "loss/total": 0.41957324743270874,
+      "step": 31,
+      "step_time_s": 1.1671695709228516,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 0.484971821308136,
+      "loss/total": 0.484971821308136,
+      "step": 32,
+      "step_time_s": 1.1668546199798584,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 0.6525919437408447,
+      "loss/total": 0.6525919437408447,
+      "step": 33,
+      "step_time_s": 1.1655044555664062,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 0.5420148968696594,
+      "loss/total": 0.5420148968696594,
+      "step": 34,
+      "step_time_s": 1.1657114028930664,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 0.538689911365509,
+      "loss/total": 0.538689911365509,
+      "step": 35,
+      "step_time_s": 1.1659080982208252,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 0.6703730821609497,
+      "loss/total": 0.6703730821609497,
+      "step": 36,
+      "step_time_s": 1.1666514873504639,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 0.7687714099884033,
+      "loss/total": 0.7687714099884033,
+      "step": 37,
+      "step_time_s": 1.1673848628997803,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 1.3487135171890259,
+      "loss/total": 1.3487135171890259,
+      "step": 38,
+      "step_time_s": 1.1661982536315918,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 0.6009772419929504,
+      "loss/total": 0.6009772419929504,
+      "step": 39,
+      "step_time_s": 1.1653766632080078,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 0.5806769132614136,
+      "loss/total": 0.5806769132614136,
+      "step": 40,
+      "step_time_s": 1.168957233428955,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 0.7449933290481567,
+      "loss/total": 0.7449933290481567,
+      "step": 41,
+      "step_time_s": 1.16733717918396,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 1.0264273881912231,
+      "loss/total": 1.0264273881912231,
+      "step": 42,
+      "step_time_s": 1.1664786338806152,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 0.7279044389724731,
+      "loss/total": 0.7279044389724731,
+      "step": 43,
+      "step_time_s": 1.1665771007537842,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 0.6726778149604797,
+      "loss/total": 0.6726778149604797,
+      "step": 44,
+      "step_time_s": 1.179659128189087,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 0.7452602386474609,
+      "loss/total": 0.7452602386474609,
+      "step": 45,
+      "step_time_s": 1.1690747737884521,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 0.5298330187797546,
+      "loss/total": 0.5298330187797546,
+      "step": 46,
+      "step_time_s": 1.1693952083587646,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 0.5057443380355835,
+      "loss/total": 0.5057443380355835,
+      "step": 47,
+      "step_time_s": 1.1713404655456543,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 0.5776636600494385,
+      "loss/total": 0.5776636600494385,
+      "step": 48,
+      "step_time_s": 1.1712255477905273,
+      "peak_vram_gb": 4.65046528
+    },
+    {
+      "loss/reverse_kl": 0.4221348464488983,
+      "loss/total": 0.4221348464488983,
+      "step": 49,
+      "step_time_s": 1.17146635055542,
+      "peak_vram_gb": 4.65046528
+    }
+  ],
+  "final_loss": 0.4221348464488983
+}

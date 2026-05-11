@@ -1,0 +1,7 @@
+{
+  "base_model": "ISTA-DASLab/Phi-3-mini-4k-instruct-AQLM-1x16",
+  "use_uv": false,
+  "rank": 8,
+  "tuned": "results/p_step/smoke_2layers.pt",
+  "ppl_wikitext2": 7.9314502060609335
+}

@@ -1,0 +1,6 @@
+{
+  "model": "ISTA-DASLab/Phi-3-mini-4k-instruct-AQLM-PV-2Bit-1x16-hf",
+  "seqlen": 2048,
+  "dtype": "bf16",
+  "ppl_wikitext2": 7.11326339927843
+}

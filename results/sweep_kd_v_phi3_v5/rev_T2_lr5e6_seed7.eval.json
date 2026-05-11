@@ -1,0 +1,6 @@
+{
+  "base_model": "ISTA-DASLab/Phi-3-mini-4k-instruct-AQLM-1x16",
+  "tuned_state": "results/sweep_kd_v_phi3_v5/rev_T2_lr5e6_seed7.pt",
+  "seqlen": 2048,
+  "ppl_wikitext2": 7.805240870707765
+}

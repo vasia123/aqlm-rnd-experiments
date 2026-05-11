@@ -1,0 +1,6 @@
+{
+  "model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+  "seqlen": 2048,
+  "dtype": "bf16",
+  "ppl_wikitext2": 7.974543610689499
+}

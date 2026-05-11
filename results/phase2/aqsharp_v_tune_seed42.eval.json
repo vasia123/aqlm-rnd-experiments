@@ -1,0 +1,7 @@
+{
+  "base_model": "ISTA-DASLab/Phi-3-mini-4k-instruct-AQLM-1x16",
+  "seqlen": 2048,
+  "rotation_seed": 42,
+  "tuned": "results/phase2/aqsharp_v_tune_seed42.pt",
+  "ppl_wikitext2": 240870.52722735246
+}

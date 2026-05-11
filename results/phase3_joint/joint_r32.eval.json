@@ -1,0 +1,6 @@
+{
+  "base_model": "ISTA-DASLab/Phi-3-mini-4k-instruct-AQLM-1x16",
+  "rank": 32,
+  "tuned": "results/phase3_joint/joint_r32.pt",
+  "ppl_wikitext2": 7.815787491629416
+}

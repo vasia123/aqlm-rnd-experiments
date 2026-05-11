@@ -1,0 +1,7 @@
+{
+  "model": "ISTA-DASLab/Phi-3-mini-4k-instruct-AQLM-1x16",
+  "seqlen": 2048,
+  "seed": 42,
+  "rotation": true,
+  "ppl_wikitext2": 8440875.830919754
+}

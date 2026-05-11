@@ -1,0 +1,29 @@
+{
+  "config": {
+    "student": "ISTA-DASLab/Phi-3-mini-4k-instruct-AQLM-1x16",
+    "fp_teacher": "microsoft/Phi-3-mini-4k-instruct",
+    "out": "results/p_step/smoke_2layers.json",
+    "p_row_chunk": 4,
+    "max_modules": 2
+  },
+  "n_modules": 2,
+  "avg_changed_fraction": 0.9939055442810059,
+  "avg_frob_before": 91.586669921875,
+  "avg_frob_after": 27.503786087036133,
+  "per_module": {
+    "model.layers.0.self_attn.o_proj": {
+      "changed_fraction": 0.9948959350585938,
+      "frob_before": 58.17445373535156,
+      "frob_after": 17.674705505371094,
+      "n_codes": 1179648,
+      "time_s": 8.057210683822632
+    },
+    "model.layers.0.self_attn.qkv_proj": {
+      "changed_fraction": 0.992915153503418,
+      "frob_before": 124.99888610839844,
+      "frob_after": 37.33286666870117,
+      "n_codes": 3538944,
+      "time_s": 23.82795000076294
+    }
+  }
+}

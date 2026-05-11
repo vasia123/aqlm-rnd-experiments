@@ -1,0 +1,6 @@
+{
+  "base_model": "ISTA-DASLab/gemma-2b-AQLM-2Bit-1x16-hf",
+  "rank": 4,
+  "tuned": "results/phase_replication_gemma2b/joint_r4.pt",
+  "ppl_wikitext2": 15.338001038453971
+}
